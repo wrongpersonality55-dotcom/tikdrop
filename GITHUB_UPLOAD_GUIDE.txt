@@ -1,0 +1,20 @@
+AFTERGLOW — FLAT GITHUB UPLOAD
+
+All files are in ONE directory. There are NO subfolders.
+
+Upload every file in this ZIP directly into the ROOT of your GitHub repository:
+- index.html
+- manifest.webmanifest
+- service-worker.js
+- icon-192.png
+- icon-512.png
+- icon.svg
+- afterglow_tiktok_media.html
+- README.txt
+
+Do not create an icons folder. The HTML, manifest, and service worker have
+been updated to use the root-level icon files.
+
+For GitHub Pages: Repository Settings > Pages > deploy from branch > select
+your main branch and /(root). GitHub Pages serves over HTTPS, which is
+required for PWA service workers.

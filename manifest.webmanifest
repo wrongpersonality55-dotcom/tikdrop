@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Afterglow \u2014 TikTok Media Utility",
+  "short_name": "Afterglow",
+  "description": "A personal media utility for public TikTok posts and content you have permission to save.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090910",
+  "theme_color": "#090910",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
